@@ -1,4 +1,4 @@
 // archivo de lectura del DataSet
-local:= leer y Users\VICTOR\Proyectos\Proyecto_seguros_1226
+local:= leer y Users\VICTOR\Proyectos6\Proyecto_seguros_1226
 BD := Oracle/Transacciones/192.123.14.5
 //fin

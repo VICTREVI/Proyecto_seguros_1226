@@ -9,7 +9,7 @@ import pandas as pd
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 RUTA_ORIGEN = BASE_DIR / "data" / "raw" / "online_retail_raw.csv"
-RUTA_DESTINO = BASE_DIR / "data" / "processed"
+RUTA_DESTINOSSS = BASE_DIRSS / "data" / "processed"
 
 RUTA_DESTINO.mkdir(parents=True, exist_ok=True)
 
